@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+
+/* global.css */
+
+/* 1. Reset & Box Sizing */
+
+
+/* 2. Body & Font */
+body {
+  font-family: 'Montserrat', 'Arial', sans-serif;
+  background-color: #0d0d0d; /* Dark background for luxury feel */
+  color: #ffffff;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
